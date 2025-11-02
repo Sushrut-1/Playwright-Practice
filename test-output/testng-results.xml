@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-25T13:50:41 IST" name="Default suite" finished-at="2025-10-25T13:51:01 IST" duration-ms="20352">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@44c03695]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2025-10-25T13:50:41 IST" name="Default test" finished-at="2025-10-25T13:51:01 IST" duration-ms="20352">
+      <class name="runner.TestRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:runner.TestRunner@44c03695]" started-at="2025-10-25T13:50:41 IST" name="setUpClass" finished-at="2025-10-25T13:50:42 IST" duration-ms="1038" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@40d10481]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@44c03695]" started-at="2025-10-25T13:50:42 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-10-25T13:51:01 IST" duration-ms="19171" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify valid Login Functionality"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Login Functionality"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.opentest4j.AssertionFailedError">
+            <message>
+              <![CDATA[Locator expected to be visible
+Error: element(s) not found
+Call log:
+  - Assert "isVisible" with timeout 5000ms
+  - waiting for locator("//div[@class=\"app_lo\"]")]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.opentest4j.AssertionFailedError: Locator expected to be visible
+Error: element(s) not found
+Call log:
+  - Assert "isVisible" with timeout 5000ms
+  - waiting for locator("//div[@class=\"app_lo\"]")
+at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:69)
+at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:47)
+at com.microsoft.playwright.impl.LocatorAssertionsImpl.expectTrue(LocatorAssertionsImpl.java:471)
+at com.microsoft.playwright.impl.LocatorAssertionsImpl.isVisible(LocatorAssertionsImpl.java:466)
+at com.microsoft.playwright.assertions.LocatorAssertions.isVisible(LocatorAssertions.java:845)
+at pages.LoginPage.verify_logo_present(LoginPage.java:45)
+at stepdefination.Login.user_login_to_application(Login.java:26)
+at ✽.User login to application(file:///C:/Users/sushr/eclipse-workspace/PlaywrightWithJava/src/test/java/features/Login.feature:7)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.opentest4j.AssertionFailedError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:runner.TestRunner@44c03695]" started-at="2025-10-25T13:51:01 IST" name="tearDownClass" finished-at="2025-10-25T13:51:01 IST" duration-ms="45" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- runner.TestRunner -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
